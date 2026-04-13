@@ -10,7 +10,7 @@ export class TwowayBindingComponent {
   name: string = ' ';
 
   // For property binding example
-  display: boolean = true;
+  display: boolean = false;
 
   // For event binding example
   message: string = '';
